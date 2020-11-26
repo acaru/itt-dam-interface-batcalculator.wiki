@@ -1,4 +1,3 @@
-### Requisitos del sistema
 Requisitos mínimos:
 
 * Necesitamos un ordenador de sobremesa o bien un portátil ya que es una aplicación de escritorio.
