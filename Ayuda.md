@@ -10,7 +10,7 @@ Si la funcionalidad nos pide contraseña nos puede salir un aviso como el siguie
 
 Insertamos la contraseña "batmovil" y le damos a "OK" para que nos dé el resultado de la operación. En caso de querer volver atrás le daremos a "Cancel".
 
-En caso de no insertarla correctamente nos saltaría una excepción y deberíamos de probar de nuevo:
+En caso de no insertarla correctamente nos saltaría una excepción y deberíamos de probar de nuevo:<br>
 ![](https://github.com/acaru/itt-dam-interface-batcalculator/blob/main/images-wiki/excepciones/passIncorrecta.png)
 
 ### Operandos vacíos
@@ -23,6 +23,6 @@ Si insertamos datos incorrectos, es decir, carácteres no númericos, nos inform
 ![](https://github.com/acaru/itt-dam-interface-batcalculator/blob/main/images-wiki/excepciones/datosIncorrectos.png)<br>
 Borramos los datos e intentamos añadir números.
 
-
+[Volver a home](https://github.com/acaru/itt-dam-interface-batcalculator/wiki)
 
 
