@@ -16,7 +16,7 @@ Los pasos para realizar la operación **SUMA** de dos números son los siguiente
 **Nota**: Podemos borrar el resultado o los operandos presionando el botón "CE" en cualquier momento.<br>
 ![](https://github.com/acaru/itt-dam-ws-interfaces/blob/master/act4Calculadora/images/CE.png)
 
-[Volver a home](https://github.com/acaru/itt-dam-ws-interfaces/wiki)
+[Volver a home](https://github.com/acaru/itt-dam-interface-batcalculator/wiki)
 
 
  
